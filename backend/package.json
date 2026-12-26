@@ -4,11 +4,12 @@
   "description": "",
   "type": "module",
   "main": "dist/index.js",
-  "scripts": {
+"scripts": {
     "dev": "tsx watch src/index.ts",
     "build": "tsc",
     "start": "node dist/index.js",
-    "seed": "tsx src/scripts/seed.ts"
+    "seed": "tsx src/scripts/seed.ts",
+    "eval": "tsx ../evals/run_evals.ts"
   },
   "keywords": [],
   "author": "",

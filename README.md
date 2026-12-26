@@ -4,10 +4,10 @@ Twiggy Genie exposes a full-stack food delivery commerce platform (120 restauran
 
 ## Live Deployment
 
-- **Genie Web App (Frontend):** `https://<YOUR_VERCEL_URL>`
-- **Commerce API (Backend):** `https://<YOUR_RENDER_URL>`
-- **Remote MCP Endpoint:** `https://<YOUR_RENDER_URL>/mcp`
-- **Health Check:** `https://<YOUR_RENDER_URL>/health`
+- **Genie Web App (Frontend):** https://frontend-xi-sepia-98.vercel.app/
+- **Commerce API (Backend):** `https://twiggy-genie-8153.onrender.com/`
+- **Remote MCP Endpoint:** `https://twiggy-genie-8153.onrender.com/mcp`
+- **Health Check:** `https://twiggy-genie-8153.onrender.com/health`
 
 *(Note: Free Render instances may take ~30–50s to wake up on the first cold request.)*
 
@@ -18,6 +18,6 @@ Twiggy Genie exposes a full-stack food delivery commerce platform (120 restauran
 ### 1. Get a Bearer Token (`POST /api/eval/token`)
 
 ```bash
-curl -X POST https://<YOUR_RENDER_URL>/api/eval/token \
+curl -X POST https://twiggy-genie-8153.onrender.com/api/eval/token \
   -H "Content-Type: application/json" \
   -d '{"diet":"veg","allergens":["peanut"],"city":"Bengaluru","budget":500}'
